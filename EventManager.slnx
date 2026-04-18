@@ -1,4 +1,5 @@
 <Solution>
-  <Project Path="EventManager.Api/EventManager.Api.csproj" />
-  <Project Path="EventManager.Data/EventManager.Data.csproj" />
+  <Project Path="src/EventManager.Api/EventManager.Api.csproj" />
+  <Project Path="src/EventManager.Data/EventManager.Data.csproj" />
+  <Project Path="tests/EventManager.Tests/EventManager.Tests.csproj" />
 </Solution>
